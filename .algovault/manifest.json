@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-07-24T16:24:54.105Z",
+  "lastUpdated": "2026-07-24T16:25:07.255Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -36,9 +36,9 @@
           ],
           "solutions": {
             "java": {
-              "syncedAt": 1784910294105,
-              "runtime": "5 ms",
-              "memory": "46 MB",
+              "syncedAt": 1784910307255,
+              "runtime": "8 ms",
+              "memory": "48.8 MB",
               "githubPath": "LeetCode/Array/Median of Two Sorted Arrays/"
             }
           }
