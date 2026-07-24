@@ -1,0 +1,17 @@
+        }
+        for (int v : nums) {
+            for (int x = 0; x < u; x++) {
+                if (two[x]) {
+                    three[x ^ v] = true;
+                }
+            }
+        }
+        int ans = 0;
+        for (boolean b : three) {
+            if (b) {
+                ans++;
+            }
+        }
+        return ans;
+    }
+}
