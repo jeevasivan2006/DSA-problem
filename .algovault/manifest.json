@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-07-24T16:23:36.769Z",
+  "lastUpdated": "2026-07-24T16:24:54.105Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -21,6 +21,25 @@
               "runtime": "0 ms",
               "memory": "47.00 MB",
               "githubPath": "LeetCode/Array/Number of Unique XOR Triplets II/"
+            }
+          }
+        },
+        "median-of-two-sorted-arrays": {
+          "questionId": "4",
+          "title": "Median of Two Sorted Arrays",
+          "titleSlug": "median-of-two-sorted-arrays",
+          "difficulty": "Hard",
+          "tags": [
+            "Array",
+            "Binary Search",
+            "Divide and Conquer"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1784910294105,
+              "runtime": "5 ms",
+              "memory": "46 MB",
+              "githubPath": "LeetCode/Array/Median of Two Sorted Arrays/"
             }
           }
         }
