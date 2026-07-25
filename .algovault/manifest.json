@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-07-24T16:25:07.255Z",
+  "lastUpdated": "2026-07-25T01:34:30.179Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -20,6 +20,12 @@
               "syncedAt": 1784910216769,
               "runtime": "0 ms",
               "memory": "47.00 MB",
+              "githubPath": "LeetCode/Array/Number of Unique XOR Triplets II/"
+            },
+            "java": {
+              "syncedAt": 1784943270179,
+              "runtime": "407 ms",
+              "memory": "47 MB",
               "githubPath": "LeetCode/Array/Number of Unique XOR Triplets II/"
             }
           }

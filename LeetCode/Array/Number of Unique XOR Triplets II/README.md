@@ -1,69 +1,58 @@
 # 3514. Number of Unique XOR Triplets II
 
 [![LeetCode Link](https://img.shields.io/badge/LeetCode-Problem_Link-FFA116?style=flat-square&logo=leetcode)](https://leetcode.com/problems/number-of-unique-xor-triplets-ii/)
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-22c55e?style=flat-square)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-eab308?style=flat-square)
 
 ## Problem Statement
 
-You are given an integer array nums.
+<p data-end="261" data-start="147">You are given an integer array <code>nums</code>.</p>
 
-A XOR triplet is defined as the XOR of three elements nums[i] XOR nums[j] XOR nums[k] where i <= j <= k.
+<p>A <strong>XOR triplet</strong> is defined as the XOR of three elements <code>nums[i] XOR nums[j] XOR nums[k]</code> where <code>i &lt;= j &lt;= k</code>.</p>
 
-Return the number of unique XOR triplet values from all possible triplets (i, j, k).
+<p>Return the number of <strong>unique</strong> XOR triplet values from all possible triplets <code>(i, j, k)</code>.</p>
 
- 
-Example 1:
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
 
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">nums = [1,3]</span></p>
 
-Input: nums = [1,3]
+<p><strong>Output:</strong> <span class="example-io">2</span></p>
 
-Output: 2
+<p><strong>Explanation:</strong></p>
 
-Explanation:
+<p data-end="158" data-start="101">The possible XOR triplet values are:</p>
 
-The possible XOR triplet values are:
+<ul data-end="280" data-start="159">
+	<li data-end="188" data-start="159"><code>(0, 0, 0) &rarr; 1 XOR 1 XOR 1 = 1</code></li>
+	<li data-end="218" data-start="189"><code>(0, 0, 1) &rarr; 1 XOR 1 XOR 3 = 3</code></li>
+	<li data-end="248" data-start="219"><code>(0, 1, 1) &rarr; 1 XOR 3 XOR 3 = 1</code></li>
+	<li data-end="280" data-start="249"><code>(1, 1, 1) &rarr; 3 XOR 3 XOR 3 = 3</code></li>
+</ul>
 
+<p data-end="343" data-start="282">The unique XOR values are <code data-end="316" data-start="308">{1, 3}</code>. Thus, the output is 2.</p>
+</div>
 
-	(0, 0, 0) → 1 XOR 1 XOR 1 = 1
-	(0, 0, 1) → 1 XOR 1 XOR 3 = 3
-	(0, 1, 1) → 1 XOR 3 XOR 3 = 1
-	(1, 1, 1) → 3 XOR 3 XOR 3 = 3
+<p><strong class="example">Example 2:</strong></p>
 
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">nums = [6,7,8,9]</span></p>
 
-The unique XOR values are {1, 3}. Thus, the output is 2.
+<p><strong>Output:</strong> <span class="example-io">4</span></p>
 
+<p><strong>Explanation:</strong></p>
 
-Example 2:
+<p>The possible XOR triplet values are <code data-end="275" data-start="267">{6, 7, 8, 9}</code>. Thus, the output is 4.</p>
+</div>
 
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Input: nums = [6,7,8,9]
+<ul>
+	<li><code>1 &lt;= nums.length &lt;= 1500</code></li>
+	<li><code>1 &lt;= nums[i] &lt;= 1500</code></li>
+</ul>
 
-Output: 4
-
-Explanation:
-
-The possible XOR triplet values are {6, 7, 8, 9}. Thus, the output is 4.
-
-
- 
-Constraints:
-
-
-	1 <= nums.length <= 1500
-	1 <= nums[i] <= 1500
-
-## Examples
-
-```
-See problem description.
-```
-
-## Constraints
-
-- (0, 0, 0) → 1 XOR 1 XOR 1 = 1
-- (0, 0, 1) → 1 XOR 1 XOR 3 = 3
-- (0, 1, 1) → 1 XOR 3 XOR 3 = 1
-- (1, 1, 1) → 3 XOR 3 XOR 3 = 3
 
 ---
 *Synced automatically with [AlgoVault](https://github.com/mr-sanjai-offl/AlgoVault)*
